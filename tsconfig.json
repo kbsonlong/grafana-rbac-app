@@ -1,0 +1,12 @@
+{
+  "extends": "@grafana/toolkit/src/config/tsconfig.plugin.json",
+  "compilerOptions": {
+    "rootDir": "./src",
+    "baseUrl": "./src",
+    "paths": {
+      "~/*": ["*"]
+    }
+  },
+  "include": ["src/**/*"],
+  "exclude": ["dist", "coverage"]
+}

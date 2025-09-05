@@ -1,0 +1,36 @@
+{
+  "name": "grafana-rbac-manager-plugin",
+  "version": "1.0.0",
+  "description": "Advanced Role-Based Access Control for Grafana OSS",
+  "scripts": {
+    "build": "grafana-toolkit plugin:build",
+    "test": "grafana-toolkit plugin:test",
+    "dev": "grafana-toolkit plugin:dev",
+    "watch": "grafana-toolkit plugin:dev --watch",
+    "sign": "grafana-toolkit plugin:sign",
+    "start": "yarn watch"
+  },
+  "author": "RBAC Team",
+  "license": "Apache-2.0",
+  "devDependencies": {
+    "@grafana/data": "latest",
+    "@grafana/runtime": "latest",
+    "@grafana/toolkit": "latest",
+    "@grafana/ui": "latest",
+    "@types/react": "^18.0.0",
+    "@types/react-dom": "^18.0.0",
+    "react": "^18.0.0",
+    "react-dom": "^18.0.0",
+    "typescript": "^4.9.0"
+  },
+  "dependencies": {
+    "@emotion/css": "^11.0.0",
+    "@emotion/react": "^11.0.0",
+    "lucide-react": "^0.263.0",
+    "react-router-dom": "^6.0.0",
+    "axios": "^1.0.0"
+  },
+  "engines": {
+    "node": ">=16"
+  }
+}

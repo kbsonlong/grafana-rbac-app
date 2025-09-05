@@ -1,0 +1,71 @@
+{
+  "type": "app",
+  "name": "RBAC Manager",
+  "id": "rbac-manager",
+  "info": {
+    "description": "Advanced Role-Based Access Control for Grafana OSS",
+    "author": {
+      "name": "RBAC Team"
+    },
+    "version": "1.0.0",
+    "updated": "2024-01-01",
+    "keywords": ["rbac", "permissions", "roles", "access-control"],
+    "logos": {
+      "small": "img/logo.svg",
+      "large": "img/logo.svg"
+    },
+    "links": [
+      {
+        "name": "Documentation",
+        "url": "https://github.com/rbac-team/grafana-rbac-plugin"
+      }
+    ]
+  },
+  "includes": [
+    {
+      "type": "page",
+      "name": "RBAC Manager",
+      "path": "/plugins/rbac-manager",
+      "role": "Admin",
+      "addToNav": true,
+      "defaultNav": true
+    },
+    {
+      "type": "page",
+      "name": "Roles",
+      "path": "/plugins/rbac-manager/roles",
+      "role": "Admin"
+    },
+    {
+      "type": "page",
+      "name": "Users",
+      "path": "/plugins/rbac-manager/users",
+      "role": "Admin"
+    },
+    {
+      "type": "page",
+      "name": "Matrix",
+      "path": "/plugins/rbac-manager/matrix",
+      "role": "Admin"
+    },
+    {
+      "type": "page",
+      "name": "Audit",
+      "path": "/plugins/rbac-manager/audit",
+      "role": "Admin"
+    }
+  ],
+  "dependencies": {
+    "grafanaVersion": ">=8.0.0",
+    "plugins": []
+  },
+  "backend": true,
+  "executable": "gpx_rbac-manager",
+  "routes": [
+    {
+      "path": "api/*",
+      "method": "*",
+      "reqRole": "Admin"
+    }
+  ]
+}
